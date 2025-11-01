@@ -40,7 +40,7 @@ A comprehensive Bash script for managing Linux users and groups through an inter
 1. Clone this repository or download the script:
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/Kareem-Ataam/ITI-Final-Bash-Scripting-Poject.git
 ```
 
 2. Make the script executable:
